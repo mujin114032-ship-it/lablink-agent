@@ -1,0 +1,1 @@
+"""Research resource domain model."""
